@@ -168,14 +168,14 @@ Fredag:
 
 Måndag: Studiedag
 
-Fredag:
+Fredag: Jag vabbar och är sjuk. Ni läser 4.3 till 4.5 hemma.
 
 
 ## Vecka 49   
 
-Måndag:
+Måndag: Ni ska läsa 4.6 till 4.7.
 
-Fredag:
+Fredag: Modul prov Kapitel 4.
 
 
 ## Vecka 50   
