@@ -311,6 +311,11 @@ Nästa applikation vi skall hårdtesta är [Argus](https://ladybird.org/). [Ladd
 
 ### Måndag  
 
+Bygg en skill! 
+
+1) Gör vår [Markdown/SKILL.md-kurs](https://tcstenungsund.github.io/markdownkurs/)
+2) Använd Claudes SKILL-skapar-skill och skapa en egen skill. Antingen en för kommunikation med dig, eller en för hur du vill att din LLM skall koda  
+
 ### Tisdag  
 
 ### Fredag   
