@@ -200,7 +200,7 @@ Skapa ett block och en meny, lägg dessa i var sitt område på sidan.
 
 -->
 
-## Vecka 48   
+## Vecka 48 
 
 ### Grundkurs i CMS  
 
