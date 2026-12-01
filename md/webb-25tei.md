@@ -269,7 +269,51 @@ Den sista är en riktigt bra övning: en halvfärdig sida där ni ska hitta och 
 
 **Quiz: CSS - Handling conflicts**  
 
-###### Färg, kontrast och typografi  
+###### Färg
+
+Det finns många färger, vilket vi kan se på ett [Color wheel](https://en.wikipedia.org/wiki/Color_wheel). Färger har också olika betydelser på olika platser, enligt [Colours In Culture](https://informationisbeautiful.net/visualizations/colours-in-cultures/).
+
+I den här kursen håller vi oss till **namngivna färger** och **hexvärden**. Det räcker långt, och det är vad ni kommer möta i annan kod.
+
+* [W3C:s lista över namngivna färger](https://www.w3.org/wiki/CSS/Properties/color/keywords)  
+* MDN [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value)  
+
+"[What The Heck Is A Hex Value Anyway?](https://youtu.be/a-9Qoso60Q8)" (4 min) ger bakgrunden till hexvärden, och [HEXplorer](https://codepen.io/robdimarzo/full/xxZgKOR) illustrerar dem. Repetition med [Hexcodle](https://hexcodle.com/).
+
+> Det finns modernare och bättre sätt att ange färg — `oklch()` framför allt. Vi tar dem i **Gränssnittsdesign Nivå 1** nästa år. Just nu vill jag att ni får hexvärden i fingrarna.
+
+###### Kontrast och tillgänglighet  
+
+Kontrast är oerhört viktigt, vilket [Contrast Rebellion](https://contrastrebellion.com/) talar om för oss. Vi rekommenderas uppnå en kontrast på minst **4,5:1** för brödtext, men vad betyder det? "[WCAG Colour Contrast: What does the 4.5:1 ratio actually mean?](https://davedavies.dev/posts/wcag-colour-contrast-explained/)"
+
+Verktyg: [Color Contrast Tool](https://www.color-contrast.dev/), [Color Palette Contrast Checker](https://color-contrast-checker.deque.com/), [Who Can Use](https://www.whocanuse.com/) och [RandomA11y](https://randoma11y.com/).
+
+###### Typografi — grundregeln
+
+En enda regel att hålla i huvudet i den här kursen:
+
+> **Sans-serif till rubriker. Serif till brödtext.** Två typsnitt, inte fler.
+
+Fem kombinationer som fungerar och som ni får använda rakt av:
+
+| Rubrik (sans) | Brödtext (serif) |
+|---|---|
+| Inter | Source Serif 4 |
+| Work Sans | Lora |
+| Archivo | Bitter |
+| Libre Franklin | Libre Baskerville |
+| Barlow | Crimson Pro |
+
+Alla fem finns fritt licensierade (OFL). Hämta dem från [Bunny Fonts](https://fonts.bunny.net) — en EU-baserad tjänst i Slovenien som är en direkt ersättare för Google Fonts, utan spårning och utan IP-loggning. Byt bara ut `fonts.googleapis.com/css` mot `fonts.bunny.net/css`. Tjänsten är listad på [European Alternatives](https://european-alternatives.eu/product/bunny-fonts). Vill ni hellre hämta filerna och lägga dem lokalt går det också bra — se
+[Open Foundry](https://open-foundry.com/).
+
+> Varför inte Google Fonts? För att era besökares IP-adresser skickas till Google varje gång sidan laddas. Det har varit uppe i EU-domstol. Ni bygger inte sidor åt er själva — ni bygger dem åt besökare, och deras data är inte er att ge bort.
+
+Varför typografi över huvud taget spelar roll djupdykar vi i under Gränssnittsdesign. Här nöjer vi oss med att det ska gå att läsa.
+
+---  
+
+Tillämpa färg, kontrast och typografi på Min egen webbplats. Kör era färgval genom ett kontrastverktyg och rätta det som inte når 4,5:1.
 
 ## Vecka 50   
 
