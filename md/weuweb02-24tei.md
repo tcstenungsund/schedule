@@ -188,27 +188,29 @@ Läxa: Se avsnitten 41-42 (Image Styles och Photo Gallery, 8min) i serien "[Drup
 
 Går bort  
 
-<!--
+## Vecka 48 
 
-Vi ser avsnitten 43-47 (Moduler, 23min) i serien "[Drupal 8 Beginner](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)".  
-
-[Uppgift: Moduler i Drupal](https://tcstenungsund.github.io/schedule/assignment.html?link=assignments/weuweb02-moduler_i_drupal)  
-
-Vi ser avsnitten 48-51 (Block och Menyer, 13min) och 52-55 (Teman, 15min) i serien "[Drupal 8 Beginner](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)".   
+Vi ser avsnitten 43-47 (Moduler, 23min) och 48-51 (Block och Menyer, 13min) i serien "[Drupal 8 Beginner](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)".   
 
 Skapa ett block och en meny, lägg dessa i var sitt område på sidan.  
 
--->
-
-## Vecka 48 
-
-### Grundkurs i CMS  
-
-<!--
-Vi ser avsnitten 56-57 (Rättigheter, 8min), 58-60 (Rapporter och Uppdatering, 10min) och 61-62 (Drupals Community, 6min) i serien "[Drupal 8 Beginner](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)".  
--->
-
 ## Vecka 49   
+
+Vi ser avsnitten 52-55 (Teman, 15min) och 56-57 (Rättigheter, 8min) i serien "[Drupal 8 Beginner](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)".   
+
+[Uppgift: Moduler i Drupal](https://tcstenungsund.github.io/schedule/assignment.html?link=assignments/weuweb02-moduler_i_drupal)  
+
+Vi ser avsnitten 58-60 (Rapporter och Uppdatering, 10min) och 61-62 (Drupals Community, 6min) i serien "[Drupal 8 Beginner](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)".  
+
+## Vecka 50   
+
+### Bygga teman i en CMS  
+
+## Vecka 51   
+
+### Bygga teman i en CMS  
+
+## Vecka 53   
 
 ###### Drupal 8 Beginner  
 | Avsnitt | Ämne                           | Tid    |
@@ -230,16 +232,6 @@ Vi ser avsnitten 56-57 (Rättigheter, 8min), 58-60 (Rapporter och Uppdatering, 1
 | 61-62   | Drupals Community              | 6 min  |
 
 Prov: Grundkurs i CMS - Drupal 8 Beginner  
-
-## Vecka 50   
-
-### Bygga teman i en CMS  
-
-## Vecka 51   
-
-### Bygga teman i en CMS  
-
-## Vecka 53   
 
 **VINTERLOV**   
 
