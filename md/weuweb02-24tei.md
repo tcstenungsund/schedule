@@ -202,6 +202,9 @@ Vi ser avsnitten 52-55 (Teman, 15min) och 56-57 (Rättigheter, 8min) i serien "[
 
 Vi ser avsnitten 58-60 (Rapporter och Uppdatering, 10min) och 61-62 (Drupals Community, 6min) i serien "[Drupal 8 Beginner](https://www.youtube.com/playlist?list=PLtaXuX0nEZk9MKY_ClWcPkGtOEGyLTyCO)".  
 
+* Bygg en meny, och koppla den till en region.
+* Skapa en roll med begränsade rättigheter, logga in som den användaren i ett privat fönster och notera vad som försvinner. 
+
 ## Vecka 50   
 
 ### Bygga teman i en CMS  
@@ -209,8 +212,6 @@ Vi ser avsnitten 58-60 (Rapporter och Uppdatering, 10min) och 61-62 (Drupals Com
 ## Vecka 51   
 
 ### Bygga teman i en CMS  
-
-## Vecka 53   
 
 ###### Drupal 8 Beginner  
 | Avsnitt | Ämne                           | Tid    |
