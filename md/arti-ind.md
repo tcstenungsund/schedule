@@ -271,7 +271,19 @@ En orsak till varför moderna metoder inom artificiell intelligens fungerar i pr
 ## Vecka 49   
 
 ###### Nytt om AI  
-* 
+* [Kommer AI-racet att leda till slaveri? Lyssna till Philip K. Dick!](https://www.tiktok.com/@popculturescientist/video/7715232475785547030)
+* ["Jensen Jenga"](https://www.tiktok.com/@thedailyshow/video/7714368526219316494) - hur kan mänsklighetens framtid hänga på en man?
+* [Google Gemini går om Antropic Claude och OpenAI ChatGPT](https://www.tiktok.com/@atmoio/video/7715110023201819918)  
+
+###### Skapa fem nyheter ur er personas synvinkel! (Gruppuppgift)  
+
+* Skärpt hastighetskontroll utanför Hagadösens Wärdshus 
+* Julgransförsäljning på den lokala bondgården 
+* Kartläggning av vildsvin i skogen kring Hagadösen 
+* Hagadösens Wärdshus erbjuder i år ett helt Veganskt julbord 
+* En egenpåhittad! 
+
+Inlämning på Teams!  
 
 ## Vecka 50   
 
