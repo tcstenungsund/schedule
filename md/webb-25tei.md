@@ -290,9 +290,7 @@ Verktyg: [Color Contrast Tool](https://www.color-contrast.dev/), [Color Palette 
 
 ###### Typografi — grundregeln
 
-En enda regel att hålla i huvudet i den här kursen:
-
-> **Sans-serif till rubriker. Serif till brödtext.** Två typsnitt, inte fler.
+En enda regel att hålla i huvudet i den här kursen: **Sans-serif till rubriker. Serif till brödtext.** Två typsnitt, inte fler.  
 
 Fem kombinationer som fungerar och som ni får använda rakt av:
 
@@ -324,6 +322,8 @@ Tillämpa färg, kontrast och typografi på Min egen webbplats. Kör era färgva
 * MDN [Sizing items in CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Sizing)  
 * MDN [Backgrounds and borders](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Backgrounds_and_borders)  
 * MDN [Overflowing content](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Overflow) (Överkurs)  
+
+> En av de bästa sätten att göra text lättläst är att begränsa längden på rader, generellt [rekommenderas en line-length](https://legibility.info/text/line-length) på 80 tecken.  
 
 ###### Orientering: JavaScript och DOM  
 
