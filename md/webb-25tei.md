@@ -321,6 +321,33 @@ Tillämpa färg, kontrast och typografi på Min egen webbplats. Kör era färgva
 
 ###### Basic looks och felsökning  
 
+* MDN [Sizing items in CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Sizing)  
+* MDN [Backgrounds and borders](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Backgrounds_and_borders)  
+* MDN [Overflowing content](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Overflow) (Överkurs)  
+
+###### Orientering: JavaScript och DOM  
+
+Vi har hela hösten pratat om HTML och CSS. Det finns ett tredje ben, och ni ska veta vad det är även om ni inte skriver det här: **JavaScript**, och det det arbetar mot — **DOM:en**.  
+
+När webbläsaren läser din HTML-fil bygger den ett träd av objekt i minnet. Det trädet är DOM:en (Document Object Model). Det är *inte* samma sak som din HTML-fil — det är webbläsarens tolkning av den. Därför visar "View page source" och "Inspect" olika saker: den ena visar filen servern skickade, den andra visar trädet som just nu finns i minnet.  
+
+JavaScript är språket som kan ändra i det trädet medan sidan är igång. Lägga till ett element, byta en klass, reagera på ett klick.  
+
+* MDN [What is JavaScript?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript)  
+* MDN [DOM scripting introduction](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting)  
+
+> Ni går djupare i JavaScript i kursen Programmering. Här räcker det att ni vet vad DOM:en är, varför den inte är samma sak som HTML-filen, och vad JavaScript gör med den.  
+
+###### Felsökning av CSS  
+
+* MDN [Debugging CSS](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Debugging_CSS)  
+
+"[Inspecting the CSS Cascade using Firefox DevTools](https://youtu.be/Sp9ZfSvpf7A)" (8 min). För en djupdykning: "[How to debug CSS with Firefox Developer Tools](https://youtu.be/AR9Em0X-N_8)" (42 min).  
+
+Öppna DevTools på er egen sida. Titta på DOM-trädet — det är precis det vi nyss pratade om. Ändra värden live. Se vilka regler som stryks över för att de förlorat i kaskaden.  
+
+* MDN Challenge: [Sizing and decorating a content panel](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Size_decorate_content_panel)  
+
 ## Vecka 51   
 
 Terminsavslutning  
