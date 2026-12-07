@@ -323,7 +323,8 @@ Bygg en skill!
 ##### Veckans Sociala medier  
 * [Kommer AI-racet att leda till slaveri? Lyssna till Philip K. Dick!](https://www.tiktok.com/@popculturescientist/video/7715232475785547030)
 * ["Jensen Jenga"](https://www.tiktok.com/@thedailyshow/video/7714368526219316494) - hur kan mänsklighetens framtid hänga på en man?
-* [Google Gemini går om Antropic Claude och OpenAI ChatGPT](https://www.tiktok.com/@atmoio/video/7715110023201819918)  
+* [Google Gemini går om Antropic Claude och OpenAI ChatGPT](https://www.tiktok.com/@atmoio/video/7715110023201819918)
+* [How to opt out of Googles new traps](https://www.tiktok.com/@meganmykal44/video/7714484132818013471)  
 
 ## Vecka 50   
 
