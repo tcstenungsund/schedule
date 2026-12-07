@@ -337,6 +337,8 @@ Bygg en skill!
 
 Använd llmfit för att lura ut vilken modell som går att köra på era laptops och installera dem i llama.cpp. Koppla den till Goose CLI och se att du kan köra den lokalt.  
 
+Veckans Dry Meme: [Llama song](https://youtu.be/KMYN4djSq7o) ([KnowYourMeme.com](https://knowyourmeme.com/memes/the-llama-song))  
+
 ### Tisdag  
 
 ### Fredag   
@@ -356,7 +358,6 @@ Använd llmfit för att lura ut vilken modell som går att köra på era laptops
 * 
 
 <!--
-Veckans Dry Meme: []() ([]())  
 Veckans Dry Meme: []() ([]())  
 Veckans Dry Meme: []() ([]())  
 Veckans Dry Meme: []() ([]())  
