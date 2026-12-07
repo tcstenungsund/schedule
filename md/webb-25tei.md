@@ -305,7 +305,7 @@ Fem kombinationer som fungerar och som ni får använda rakt av:
 Alla fem finns fritt licensierade (OFL). Hämta dem från [Bunny Fonts](https://fonts.bunny.net) — en EU-baserad tjänst i Slovenien som är en direkt ersättare för Google Fonts, utan spårning och utan IP-loggning. Byt bara ut `fonts.googleapis.com/css` mot `fonts.bunny.net/css`. Tjänsten är listad på [European Alternatives](https://european-alternatives.eu/product/bunny-fonts). Vill ni hellre hämta filerna och lägga dem lokalt går det också bra — se
 [Open Foundry](https://open-foundry.com/).
 
-> Varför inte Google Fonts? För att era besökares IP-adresser skickas till Google varje gång sidan laddas. Det har varit uppe i EU-domstol. Ni bygger inte sidor åt er själva — ni bygger dem åt besökare, och deras data är inte er att ge bort.
+> Varför inte Google Fonts? För att era besökares IP-adresser skickas till Google varje gång sidan laddas. Det har varit uppe i domstol i EU. Ni bygger inte sidor åt er själva — ni bygger dem åt besökare, och deras data är inte er att ge bort.
 
 Varför typografi över huvud taget spelar roll djupdykar vi i under Gränssnittsdesign. Här nöjer vi oss med att det ska gå att läsa.
 
