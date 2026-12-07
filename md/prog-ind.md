@@ -180,20 +180,20 @@ Fredag: Modul prov Kapitel 4.
 
 ## Vecka 50   
 
-Måndag:
+Måndag: Vi börjar med The Final Project - Tic-Tac-Toe från Netacad.
 
-Fredag:
+Fredag: The Final Project - Tic-Tac-Toe från Netacad.
 
 
 ## Vecka 51   
 
-Måndag:
+Måndag: The Final Project - Tic-Tac-Toe från Netacad.
 
-Fredag:
+Fredag: The Final Project - Tic-Tac-Toe från Netacad.
 
 ## Vecka 52
 
-Måndag:
+Måndag: Slutprov i Python Essentials, teori och praktiskt.
 
 
 ## Vecka 53   
