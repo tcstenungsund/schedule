@@ -329,6 +329,13 @@ Bygg en skill!
 
 ### Måndag  
 
+* Installera [llmfit](https://www.llmfit.org/)  
+* Installera [llama](https://llama.app/)  
+* Installera [Goose CLI](https://goose-docs.ai/)
+* Installera [Kiro Crew](https://kiro.dev/crew/)  
+
+Använd llmfit för att lura ut vilken modell som går att köra på era laptops och installera dem i llama.cpp. Koppla den till Goose CLI och se att du kan köra den lokalt.  
+
 ### Tisdag  
 
 ### Fredag   
