@@ -341,6 +341,18 @@ Veckans Dry Meme: [Llama song](https://youtu.be/KMYN4djSq7o) ([KnowYourMeme.com]
 
 ### Tisdag  
 
+> Review every past conversation with me that you can access, plus anything you have stored about me. Then give me an honest, evidence-based assessment in three parts.
+> Ground rules:
+> - Start by stating how many conversations you actually reviewed and over what period, so I know how much the assessment rests on.
+> - Base every point on concrete evidence. For each one, name the conversation (title or date) and what I said or did that supports it.
+> - Prefer patterns that recur across several conversations over one-off moments.
+> - Label each point "observed" or "inferred", with confidence: high, medium or low.
+> - No flattery, no softening, no statements that would fit almost anyone. If a point could apply to most people, cut it.
+> 
+> 1. Hidden strengths (max 3): things I do well but don't seem to recognise. I never name them, I downplay them, or I treat them as ordinary.
+> 2. Blind spots (max 3): weaknesses I'm unaware of. These are things I think I do well but don't, or habits that hold me back without my noticing. For each, give the evidence, what it costs me, and one concrete correction.
+> 3. Greatest unexplored opportunity (exactly 1): something that combines my strengths and blind spots and that I haven't pursued. Explain why it fits me in particular, what the first step would be this month, and the main risk.
+
 ### Fredag   
 
 ##### Veckans Sociala medier  
