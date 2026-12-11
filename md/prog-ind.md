@@ -189,11 +189,11 @@ Fredag: The Final Project - Tic-Tac-Toe från Netacad.
 
 Måndag: The Final Project - Tic-Tac-Toe från Netacad.
 
-Fredag: The Final Project - Tic-Tac-Toe från Netacad.
+Fredag: Slutprov i Python Essentials - Netacad
 
 ## Vecka 52
 
-Måndag: Slutprov i Python Essentials, teori och praktiskt.
+Måndag: Slutprov i Python, praktiskt.
 
 
 ## Vecka 53   
