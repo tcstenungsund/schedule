@@ -288,7 +288,19 @@ Inlämning på Teams!
 ## Vecka 50   
 
 ###### Nytt om AI  
-* 
+* [Steam is drowning in AI slop](https://www.youtube.com/shorts/nb_vLIw1uFo)
+* [Vad är Super Intelligence egentligen?](https://www.tiktok.com/@professorcasey/video/7713745342478503199)
+* "[Princeton scientists build a computer with living brain cells that could transform AI](https://www.sciencedaily.com/releases/2026/11/261128193125.htm)"
+* [Varför motsäger rubrikerna om AI varandra?](https://www.tiktok.com/@distilled_ai/video/7699106734274628877)
+* [Problemet är Technical Debt, inte AI](https://www.tiktok.com/@alice.t.oxford/video/7717217476341140758)
+* [Kan AI tänka nytt?](https://www.tiktok.com/@theoriesofeverything_/video/7708399264744918286)
+* [Human-washing is the new greenwashing](https://www.tiktok.com/@mirandadoesbrands/video/7712181485784042785)  
+
+Gör klart uppgiften från förra veckan.  
+
+###### Din grupps personas svar på nyhetsinlägg (Gruppuppgift)  
+
+På Teams, under delade filer, finner ni nyhetsinlägg. Där finns de andra gruppernas nyheter. Skriv nu din personas svar på vart och ett av de inläggen. Vad skulle hen tycka om det hen läser?  
 
 ## Vecka 51   
 
