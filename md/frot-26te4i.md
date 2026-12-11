@@ -341,6 +341,8 @@ Veckans Dry Meme: [Llama song](https://youtu.be/KMYN4djSq7o) ([KnowYourMeme.com]
 
 ### Tisdag  
 
+##### Vad kan AI:n säga om dig?  
+
 > Review every past conversation with me that you can access, plus anything you have stored about me. Then give me an honest, evidence-based assessment in three parts.
 > Ground rules:
 > - Start by stating how many conversations you actually reviewed and over what period, so I know how much the assessment rests on.
@@ -356,7 +358,15 @@ Veckans Dry Meme: [Llama song](https://youtu.be/KMYN4djSq7o) ([KnowYourMeme.com]
 ### Fredag   
 
 ##### Veckans Sociala medier  
-* 
+* [Steam is drowning in AI slop](https://www.youtube.com/shorts/nb_vLIw1uFo)
+* [Vad är Super Intelligence egentligen?](https://www.tiktok.com/@professorcasey/video/7713745342478503199)
+* "[Princeton scientists build a computer with living brain cells that could transform AI](https://www.sciencedaily.com/releases/2026/11/261128193125.htm)"
+* [Varför motsäger rubrikerna om AI varandra?](https://www.tiktok.com/@distilled_ai/video/7699106734274628877)
+* [Problemet är Technical Debt, inte AI](https://www.tiktok.com/@alice.t.oxford/video/7717217476341140758)
+* [AI förändrar vad som krävs av programmerare hos Anthropic](https://teknikveckan.se/ai-forandrar-vad-som-kravs-av-programmerare-hos-anthropic)
+* [Linux Foundation Launches Space Grade Linux Foundation to Advance Open Source Software for Space Systems](https://www.linuxfoundation.org/press/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems)
+* [Opensource kills paied AI](https://www.tiktok.com/@vladojoinee/video/7713101343958895892)  
+* [Slopstrap](https://slopstrap.mikelacher.com/)  
 
 ## Vecka 51   
 
@@ -379,6 +389,7 @@ Veckans Dry Meme: []() ([]())
 Veckans Dry Meme: []() ([]())  
 Veckans Dry Meme: []() ([]())  
 
+I'm on a horse  
 Look at my horse 
 Duck Lemonade stand 
 Nahrwahl
