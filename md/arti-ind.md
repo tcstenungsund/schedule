@@ -313,6 +313,7 @@ På Teams, under delade filer, finner ni nyhetsinlägg. Där finns de andra grup
 
 ## Vecka 1
 
+Maskin-inlärning!  
 
 ## Vecka 2   
 
