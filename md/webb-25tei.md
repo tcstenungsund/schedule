@@ -350,7 +350,11 @@ JavaScript är språket som kan ändra i det trädet medan sidan är igång. Lä
 
 ## Vecka 51   
 
-Terminsavslutning  
+**Quiz: Storlek, bakgrunder, DOM och felsökning**
+
+Dagens föreläsning är "[Start Over-Engineering Your CSS](https://youtu.be/k_3pRxdv-cI)" (50 min) av Kevin Powell från CSS Day 2024, en av branschens riktigt stora konferenser.    
+
+Resten av lektionen ägnar vi åt att putsa på våra webbplatser!  
 
 ## Vecka 52
 
@@ -361,6 +365,8 @@ Terminsavslutning
 ###### Tävling  
 
 ## Vecka 3   
+
+Genomgång av tävlingen och omröstning  
 
 ###### Repetition och frågestund  
 
