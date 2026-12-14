@@ -372,6 +372,8 @@ Veckans Dry Meme: [Llama song](https://youtu.be/KMYN4djSq7o) ([KnowYourMeme.com]
 
 ### Måndag  
 
+Lös lokal MCP!
+
 ### Tisdag  
 
 ### Fredag   
