@@ -372,9 +372,11 @@ Veckans Dry Meme: [Llama song](https://youtu.be/KMYN4djSq7o) ([KnowYourMeme.com]
 
 ### Måndag  
 
-Lös lokal MCP!
+Fortsätt med uppgifterna från förra veckan, men se också över hur vi löser lokal MCP. Om jag har en hög med data som jag vill låta AI accessa utan att faktiskt läsa in alltihop, hur lägger jag till en MCP i kedjan?  
 
 ### Tisdag  
+
+Kolla upp [WebMCP](https://webmcp.dev/)! Är det något vi kan använda som standard på varenda PWA vi bygger? Vad krävs? Blir det stor overhead?  
 
 ### Fredag   
 
