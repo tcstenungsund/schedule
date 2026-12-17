@@ -222,7 +222,9 @@ Vi ser avsnitten 58-60 (Rapporter och Uppdatering, 10min) och 61-62 (Drupals Com
 
 ## Vecka 51   
 
-### Bygga teman i en CMS  
+Enkät  
+
+Repetition  
 
 ###### Drupal 8 Beginner  
 | Avsnitt | Ämne                           | Tid    |
