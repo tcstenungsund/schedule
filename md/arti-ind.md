@@ -305,13 +305,21 @@ På Teams, under delade filer, finner ni nyhetsinlägg. Där finns de andra grup
 ## Vecka 51   
 
 ###### Nytt om AI  
-* 
+* [AI sorta just killed privacy forever](https://www.tiktok.com/@maxfishershow/video/7720393727402937631)
+* [Claude Conjectures](https://www.anthropic.com/conjectures) - Anthropic tar sig an världens biologer
+* [How to torture a language learning model](https://www.youtube.com/shorts/yN79mCiT5cU)
+* [AI har tredubblat Wikimedia Foundations hårdvarukostnader på ett år](https://computersweden.se/article/4260448/ai-har-tredubblat-wikimedia-foundations-hardvarukostnader-pa-ett-ar.html)
+* [Is Your AI Employee Struggling? Try Saying ‘I Love You’](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/)  
+* [Livsråd från Jimmie Carr](https://www.tiktok.com/@jimmycarr/video/7710717108715359520)  
+* [Websites made in Claude - I can absolutely tell](https://www.tiktok.com/@superlunardesign/video/7717805079071345951)  
 
 ###### Vibekoda en SKILL.md  
 
-Öppna [Kenneths stream](https://asciinema.org/s/yORCO6eGXGFjCODg) i en webbläsare! Följ med när han använder Claude för att skapa en ny skill som kommer att ta era nyhetsinlägg och göra dom redo för publisering!  
+Öppna [Kenneths stream](https://asciinema.org/s/yORCO6eGXGFjCODg) i en webbläsare (ej i Teams)! Följ med när han använder Claude för att skapa en ny skill som kommer att ta era nyhetsinlägg och göra dom redo för publisering!  
 
 Sista dagen inför vinterlovet, nu samlar vi ihop vad vi gjort de senaste veckorna och förpackar det vackert till en present, som Ronnie sedan kommer publisera de kommande veckorna! Skapa fem nyheter ur er personas synvinkel med hjälp av er skill (om ni inte gjort det innan), och generera sedan ett svar på varje inlägg som de andra gruppernas personas har skrivit!  
+
+Lämna in på Teams!  
 
 ## Vecka 52   
 
