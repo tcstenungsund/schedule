@@ -307,7 +307,9 @@ På Teams, under delade filer, finner ni nyhetsinlägg. Där finns de andra grup
 ###### Nytt om AI  
 * 
 
-## Vecka 53   
+Sista dagen inför vinterlovet, nu samlar vi ihop vad vi gjort de senaste veckorna och förpackar det vackert till en present, som Ronnie sedan kommer publisera de kommande veckorna! Skapa fem nyheter ur er personas synvinkel med hjälp av er skill, och generera sedan ett svar på varje inlägg som de andra gruppernas personas har skrivit!  
+
+## Vecka 52   
 
 **VINTERLOV**   
 
